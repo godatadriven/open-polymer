@@ -4,7 +4,7 @@ Open resources for the Polymer Challenge
 ## Install dependencies
 Clone this repo and run:
 ```bash
-uv sync
+uv sync --all-extras
 ```
 
 ## Data
@@ -27,4 +27,3 @@ The notebook [notebooks/data/split_validation.ipynb](notebooks/data/split_valida
 
 # Molecular Property Embeddings
 The folder [notebooks/embeddings](notebooks/embeddings) contains the code used to assess molecular property embeddings and train predictive models.
-
